@@ -3,7 +3,7 @@
  * Los textos traducibles (rol, descripción, keywords) viven en src/app/i18n/locales/.
  */
 
-const rawUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const rawUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:5000";
 
 export const siteConfig = {
   name: "Guillermo Laviero Correia",
@@ -15,8 +15,8 @@ export const siteConfig = {
   lastUpdated: "2026-12-13",
   links: {
     github: "https://github.com/Guille-LC",
-    // TODO: reemplazá con tus enlaces reales
-    linkedin: "https://www.linkedin.com/in/tu-usuario",
+    linkedin: "https://www.linkedin.com/in/guillermo-laviero-correia-03a017175/",
+    // TODO: reemplazá con tu email real
     email: "tu-email@ejemplo.com",
   },
 } as const;

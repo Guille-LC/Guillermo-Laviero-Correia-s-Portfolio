@@ -9,18 +9,56 @@
     "p1": "Sou desenvolvedor Full Stack com experiência em TypeScript, React, Next.js e Node.js. Gosto de transformar ideias em produtos rápidos, fáceis de manter e de encontrar nos buscadores.",
     "p2": "No momento busco novas oportunidades onde possa contribuir tanto no frontend quanto no backend."
   },
+  "soft-skills": {
+    "title": "Soft skills",
+    "certificate": "Ver certificado",
+    "certificateLabel": "Ver certificado de {{skill}}",
+    "items": {
+      "communication": {
+        "title": "Comunicação e oratória",
+        "description": "Explico ideias técnicas com clareza, tanto para equipes técnicas quanto para pessoas sem conhecimento de programação, por escrito e diante de uma plateia."
+      },
+      "timeManagement": {
+        "title": "Gestão do tempo",
+        "description": "Organizo e priorizo as tarefas para cumprir os prazos sem abrir mão da qualidade."
+      },
+      "teamwork": {
+        "title": "Trabalho em equipe",
+        "description": "Colaboro com outros desenvolvedores e áreas do projeto: compartilho conhecimento, dou e recebo feedback em code reviews e busco soluções em conjunto."
+      },
+      "adaptability": {
+        "title": "Adaptabilidade",
+        "description": "Me adapto rapidamente a novas tecnologias, equipes e mudanças de prioridade, e aprendo o que o projeto precisa."
+      },
+      "empathy": {
+        "title": "Empatia",
+        "description": "Escuto e me coloco no lugar de colegas e usuários para entender suas necessidades antes de propor soluções."
+      },
+      "mentoring": {
+        "title": "Mentoria e coaching",
+        "description": "Acompanho outras pessoas no seu aprendizado: explico conceitos, reviso seu código e as ajudo a crescer com autonomia."
+      },
+      "responsibility": {
+        "title": "Responsabilidade e honestidade",
+        "description": "Cumpro o que me comprometo e comunico com transparência os avanços, os riscos e os erros."
+      }
+    }
+  },
   "skills": {
-    "title": "Habilidades",
+    "title": "Habilidades técnicas",
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend",
       "database": "Bancos de dados",
-      "tools": "Ferramentas"
+      "tools": "Ferramentas",
+      "seo": "SEO",
+      "ai": "Inteligência artificial"
     },
     "items": {
       "restApis": "APIs REST",
       "auth": "Autenticação",
-      "seo": "SEO técnico"
+      "onPageSeo": "SEO On-Page",
+      "offPageSeo": "SEO Off-Page"
     }
   },
   "projects": {

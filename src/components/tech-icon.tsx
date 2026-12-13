@@ -1,7 +1,18 @@
 import { useId } from "react";
 import { getIconData, iconToSVG } from "@iconify/utils";
 import { icons as logos } from "@iconify-json/logos";
-import { KeyRound, Search, Server, Webhook, type LucideIcon } from "lucide-react";
+import {
+  Braces,
+  Bug,
+  FileText,
+  Gauge,
+  KeyRound,
+  Link2,
+  Search,
+  Server,
+  Webhook,
+  type LucideIcon,
+} from "lucide-react";
 
 type TechIconSource =
   // Logo a color del set "logos" de Iconify (https://icon-sets.iconify.design/logos/)
@@ -10,24 +21,38 @@ type TechIconSource =
   | { lucide: LucideIcon };
 
 const techIcons: Record<string, TechIconSource> = {
+  JavaScript: { logo: "javascript" },
   TypeScript: { logo: "typescript-icon" },
   React: { logo: "react" },
-  "Next.js": { logo: "nextjs-icon" },
+  "Next.js": { logo: "nextjs-icon", invertOnDark: true },
   "Tailwind CSS": { logo: "tailwindcss-icon" },
   HTML: { logo: "html-5" },
   CSS: { logo: "css-3" },
+  Sass: { logo: "sass" },
   "Node.js": { logo: "nodejs-icon" },
   Express: { lucide: Server },
+  Java: { logo: "java" },
   restApis: { lucide: Webhook },
   auth: { lucide: KeyRound },
   PostgreSQL: { logo: "postgresql" },
   MongoDB: { logo: "mongodb-icon" },
-  Prisma: { logo: "prisma", invertOnDark: true },
+  Firebase: { logo: "firebase-icon" },
+  NoSQL: { lucide: Braces },
+  Claude: { logo: "claude-icon" },
+  "GitHub Copilot": { logo: "github-copilot", invertOnDark: true },
   Git: { logo: "git-icon" },
   Docker: { logo: "docker-icon" },
+  Postman: { logo: "postman-icon" },
   Vercel: { logo: "vercel-icon", invertOnDark: true },
   SEO: { lucide: Search },
-  seo: { lucide: Search },
+  onPageSeo: { lucide: FileText },
+  offPageSeo: { lucide: Link2 },
+  "Google Search Console": { logo: "google-search-console" },
+  "Google Analytics": { logo: "google-analytics" },
+  "Google Tag Manager": { logo: "google-tag-manager" },
+  "Google Ads": { logo: "google-ads" },
+  Moz: { lucide: Gauge },
+  "Screaming Frog": { lucide: Bug },
 };
 
 /**

@@ -1,10 +1,14 @@
 {
   "role": "Desenvolvedor Full Stack",
   "skipToContent": "Pular para o conteúdo",
+  "seeMore": "Ver mais",
+  "seeMoreLabel": "Ver mais: {{section}}",
+  "backHome": "Voltar ao início",
   "nav": {
     "label": "Navegação principal",
     "about": "Sobre mim",
-    "skills": "Habilidades",
+    "soft-skills": "Soft skills",
+    "skills": "Habilidades técnicas",
     "projects": "Projetos",
     "contact": "Contato"
   },

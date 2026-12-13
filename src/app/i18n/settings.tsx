@@ -1,28 +1,30 @@
 import type { InitOptions } from "i18next";
 import { TranslationFilesType } from "./types/translation.types";
 
+// El orden importa: es el orden del selector y el primero es el que elige
+// accept-language cuando el navegador no pide ninguno de estos idiomas.
 export enum AvailableLanguages {
-  es = "es",
   en = "en",
+  es = "es",
   pt = "pt",
 }
 
-export const fallbackLng = AvailableLanguages.es;
+export const fallbackLng = AvailableLanguages.en;
 export const languages = Object.values(AvailableLanguages);
 export const defaultNS = TranslationFilesType.common;
 export const cookieName = "i18next";
 
 /** Locale de Open Graph para cada idioma */
 export const ogLocales: Record<AvailableLanguages, string> = {
-  es: "es_ES",
   en: "en_US",
+  es: "es_ES",
   pt: "pt_BR",
 };
 
 /** Nombre de cada idioma escrito en ese mismo idioma (para el selector) */
 export const languageNames: Record<AvailableLanguages, string> = {
-  es: "Español",
   en: "English",
+  es: "Español",
   pt: "Português",
 };
 
