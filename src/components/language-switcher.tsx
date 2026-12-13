@@ -21,6 +21,9 @@ export function LanguageSwitcher({ lng }: { lng: AvailableLanguages }) {
           <li key={language}>
             <Link
               href={`/${language}`}
+              // Cambiar de idioma no debe mover la página: sin esto, Next hace scroll
+              // automático tras la navegación y la deja anclada en "Sobre mí".
+              scroll={false}
               hrefLang={language}
               lang={language}
               aria-current={isCurrent ? "page" : undefined}
