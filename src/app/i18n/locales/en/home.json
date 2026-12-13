@@ -9,18 +9,56 @@
     "p1": "I'm a Full Stack developer with experience in TypeScript, React, Next.js and Node.js. I enjoy turning ideas into fast, maintainable products that are easy to find on search engines.",
     "p2": "I'm currently looking for new opportunities where I can contribute on both the frontend and the backend."
   },
+  "soft-skills": {
+    "title": "Soft skills",
+    "certificate": "View certificate",
+    "certificateLabel": "View certificate for {{skill}}",
+    "items": {
+      "communication": {
+        "title": "Communication & public speaking",
+        "description": "I explain technical ideas clearly to both technical teams and non-technical people, in writing and in front of an audience."
+      },
+      "timeManagement": {
+        "title": "Time management",
+        "description": "I organize and prioritize tasks to meet deadlines without compromising quality."
+      },
+      "teamwork": {
+        "title": "Teamwork",
+        "description": "I collaborate with other developers and project areas: I share knowledge, give and receive feedback in code reviews, and solve problems together."
+      },
+      "adaptability": {
+        "title": "Adaptability",
+        "description": "I quickly adapt to new technologies, teams and shifting priorities, and learn whatever the project needs."
+      },
+      "empathy": {
+        "title": "Empathy",
+        "description": "I listen and put myself in the shoes of teammates and users to understand their needs before proposing solutions."
+      },
+      "mentoring": {
+        "title": "Mentoring & coaching",
+        "description": "I support others as they learn: explaining concepts, reviewing their code and helping them grow independently."
+      },
+      "responsibility": {
+        "title": "Responsibility & honesty",
+        "description": "I follow through on my commitments and communicate progress, risks and mistakes transparently."
+      }
+    }
+  },
   "skills": {
     "title": "Skills",
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend",
       "database": "Databases",
-      "tools": "Tools"
+      "tools": "Tools",
+      "seo": "SEO",
+      "ai": "Artificial intelligence"
     },
     "items": {
       "restApis": "REST APIs",
       "auth": "Authentication",
-      "seo": "Technical SEO"
+      "onPageSeo": "On-Page SEO",
+      "offPageSeo": "Off-Page SEO"
     }
   },
   "projects": {

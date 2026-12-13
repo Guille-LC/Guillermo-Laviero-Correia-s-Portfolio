@@ -12,11 +12,11 @@ export function NotFoundContent() {
   const { t } = useTranslationPassive(lng, TranslationFilesType.common, { keyPrefix: "notFound" });
 
   return (
-    <section className="mx-auto flex max-w-5xl flex-col items-start gap-4 px-6 py-32">
-      <p className="font-mono text-sm text-accent">404</p>
-      <h1 className="text-4xl font-bold tracking-tight">{t("title")}</h1>
-      <p className="text-muted">{t("description")}</p>
-      <Link href={`/${lng}`} className="text-accent underline-offset-4 hover:underline">
+    <section className="mx-auto flex max-w-6xl flex-col items-start gap-5 px-6 py-32">
+      <p className="font-mono text-lg text-accent">404</p>
+      <h1 className="text-5xl font-bold tracking-tight">{t("title")}</h1>
+      <p className="text-2xl text-muted">{t("description")}</p>
+      <Link href={`/${lng}`} className="text-lg text-accent underline-offset-4 hover:underline">
         {t("back")}
       </Link>
     </section>

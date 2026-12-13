@@ -13,7 +13,7 @@ export function LanguageSwitcher({ lng }: { lng: AvailableLanguages }) {
   return (
     <ul
       aria-label={t("language.label")}
-      className="flex items-center rounded-full border border-border bg-surface p-0.5 font-mono text-xs"
+      className="flex items-center rounded-full border border-border bg-surface p-0.5 font-mono text-sm"
     >
       {languages.map((language) => {
         const isCurrent = language === lng;
@@ -28,7 +28,7 @@ export function LanguageSwitcher({ lng }: { lng: AvailableLanguages }) {
               lang={language}
               aria-current={isCurrent ? "page" : undefined}
               aria-label={t("language.switchTo", { language: languageNames[language] })}
-              className={`block rounded-full px-2.5 py-1 uppercase transition-colors ${
+              className={`block rounded-full px-3 py-1 uppercase transition-colors ${
                 isCurrent
                   ? "bg-accent text-background"
                   : "text-muted hover:text-foreground"

@@ -36,15 +36,15 @@ export function ThemeToggle({ lng }: { lng: AvailableLanguages }) {
       onClick={toggle}
       aria-label={t("theme.toggle")}
       title={t("theme.title")}
-      className="relative inline-flex size-9 items-center justify-center rounded-full border border-border bg-surface text-foreground transition-colors hover:border-accent hover:text-accent"
+      className="relative inline-flex size-10 items-center justify-center rounded-full border border-border bg-surface text-foreground transition-colors hover:border-accent hover:text-accent"
     >
       {/* Anillo pulsante para invitar al click; se oculta cuando el usuario ya eligió tema */}
       <span
         aria-hidden="true"
         className="theme-hint pointer-events-none absolute inset-0 rounded-full ring-2 ring-accent motion-safe:animate-ping"
       />
-      <Moon className="size-4 dark:hidden" aria-hidden="true" />
-      <Sun className="hidden size-4 dark:block" aria-hidden="true" />
+      <Moon className="size-5 dark:hidden" aria-hidden="true" />
+      <Sun className="hidden size-5 dark:block" aria-hidden="true" />
     </button>
   );
 }

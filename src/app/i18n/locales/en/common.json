@@ -1,9 +1,13 @@
 {
   "role": "Full Stack Developer",
   "skipToContent": "Skip to content",
+  "seeMore": "See more",
+  "seeMoreLabel": "See more: {{section}}",
+  "backHome": "Back to home",
   "nav": {
     "label": "Main navigation",
     "about": "About",
+    "soft-skills": "Soft skills",
     "skills": "Skills",
     "projects": "Projects",
     "contact": "Contact"

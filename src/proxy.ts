@@ -12,7 +12,7 @@ export const config = {
 
 /**
  * Si la URL no empieza con un idioma, redirige a /<idioma>/...
- * Orden para elegir el idioma: cookie → header Accept-Language → fallback.
+ * Orden para elegir el idioma: cookie → header Accept-Language → fallback (en).
  */
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;

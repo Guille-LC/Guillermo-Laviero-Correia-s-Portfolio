@@ -9,7 +9,7 @@ export async function Footer({ lng }: { lng: AvailableLanguages }) {
 
   return (
     <footer className="border-t border-border/60">
-      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-muted sm:flex-row">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-10 text-base text-muted sm:flex-row">
         <p>
           {siteConfig.name} · {t("role")}
         </p>
@@ -21,7 +21,7 @@ export async function Footer({ lng }: { lng: AvailableLanguages }) {
             aria-label="GitHub"
             className="transition-colors hover:text-foreground"
           >
-            <GithubIcon className="size-5" />
+            <GithubIcon className="size-6" />
           </a>
           <a
             href={siteConfig.links.linkedin}
@@ -30,7 +30,7 @@ export async function Footer({ lng }: { lng: AvailableLanguages }) {
             aria-label="LinkedIn"
             className="transition-colors hover:text-foreground"
           >
-            <LinkedinIcon className="size-5" />
+            <LinkedinIcon className="size-6" />
           </a>
         </div>
       </div>
