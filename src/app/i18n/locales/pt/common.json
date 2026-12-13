@@ -1,0 +1,24 @@
+{
+  "role": "Desenvolvedor Full Stack",
+  "skipToContent": "Pular para o conteúdo",
+  "nav": {
+    "label": "Navegação principal",
+    "about": "Sobre mim",
+    "skills": "Habilidades",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "theme": {
+    "toggle": "Alternar entre tema claro e escuro",
+    "title": "Mudar tema"
+  },
+  "language": {
+    "label": "Idioma",
+    "switchTo": "Ver o site em {{language}}"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "A página que você procura não existe ou foi movida.",
+    "back": "Voltar ao início"
+  }
+}

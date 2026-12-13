@@ -1,0 +1,24 @@
+{
+  "role": "Full Stack Developer",
+  "skipToContent": "Skip to content",
+  "nav": {
+    "label": "Main navigation",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "theme": {
+    "toggle": "Toggle light and dark theme",
+    "title": "Change theme"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "View the site in {{language}}"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for doesn't exist or has been moved.",
+    "back": "Back to home"
+  }
+}
