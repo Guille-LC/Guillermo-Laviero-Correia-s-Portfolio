@@ -1,0 +1,13 @@
+{
+  "title": "{{name}} | Desarrollador Full Stack",
+  "description": "Portafolio de {{name}}, desarrollador Full Stack especializado en TypeScript, React, Next.js y Node.js. Proyectos, experiencia y contacto.",
+  "keywords": [
+    "desarrollador full stack",
+    "programador web",
+    "TypeScript",
+    "Next.js",
+    "React",
+    "Node.js",
+    "portafolio"
+  ]
+}

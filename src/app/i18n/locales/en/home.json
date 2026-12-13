@@ -1,0 +1,53 @@
+{
+  "hero": {
+    "description": "I build complete web applications, from the interface to the API and the database, with a focus on performance, accessibility and SEO.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch"
+  },
+  "about": {
+    "title": "About me",
+    "p1": "I'm a Full Stack developer with experience in TypeScript, React, Next.js and Node.js. I enjoy turning ideas into fast, maintainable products that are easy to find on search engines.",
+    "p2": "I'm currently looking for new opportunities where I can contribute on both the frontend and the backend."
+  },
+  "skills": {
+    "title": "Skills",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Databases",
+      "tools": "Tools"
+    },
+    "items": {
+      "restApis": "REST APIs",
+      "auth": "Authentication",
+      "seo": "Technical SEO"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "technologies": "Technologies",
+    "code": "Code",
+    "codeLabel": "View the code for {{project}}",
+    "demo": "Demo",
+    "demoLabel": "View the demo of {{project}}",
+    "items": {
+      "fullstack": {
+        "title": "Full Stack Project",
+        "description": "Web application with authentication, an admin dashboard and a REST API. Describe the problem it solves and its impact here."
+      },
+      "api": {
+        "title": "REST API",
+        "description": "Backend service with validation, tests and OpenAPI documentation. Mention concrete metrics if you have them."
+      },
+      "portfolio": {
+        "title": "This portfolio",
+        "description": "SEO-optimized site available in three languages: metadata, dynamic Open Graph, sitemap, hreflang and JSON-LD structured data."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Do you have a project or a job opportunity? Write to me and I'll get back to you as soon as possible.",
+    "email": "Send email"
+  }
+}

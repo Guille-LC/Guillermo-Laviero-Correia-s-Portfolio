@@ -3,8 +3,14 @@
 import { useLayoutEffect } from "react";
 import { Moon, Sun } from "lucide-react";
 import { applyStoredTheme, DEFAULT_THEME, THEME_STORAGE_KEY, type Theme } from "@/lib/theme";
+import { useTranslationPassive } from "@/app/i18n/client";
+import type { AvailableLanguages } from "@/app/i18n/settings";
+import { TranslationFilesType } from "@/app/i18n/types/translation.types";
 
-export function ThemeToggle() {
+export function ThemeToggle({ lng }: { lng: AvailableLanguages }) {
+  // Solo lectura: la cookie de idioma ya la maneja LanguageSwitcher.
+  const { t } = useTranslationPassive(lng, TranslationFilesType.common);
+
   // En desarrollo, Strict Mode resetea los atributos de <html> al remontar; los reaplicamos.
   // En producción no cambia nada (el script en línea ya los puso).
   useLayoutEffect(() => {
@@ -28,8 +34,8 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label="Cambiar entre tema claro y oscuro"
-      title="Cambiar tema"
+      aria-label={t("theme.toggle")}
+      title={t("theme.title")}
       className="relative inline-flex size-9 items-center justify-center rounded-full border border-border bg-surface text-foreground transition-colors hover:border-accent hover:text-accent"
     >
       {/* Anillo pulsante para invitar al click; se oculta cuando el usuario ya eligió tema */}

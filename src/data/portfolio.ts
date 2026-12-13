@@ -1,37 +1,37 @@
+/**
+ * Datos de proyectos y habilidades que no dependen del idioma.
+ * Títulos y descripciones se traducen en src/app/i18n/locales/<idioma>/home.json:
+ *   - projects.items.<id>.title / .description
+ *   - skills.groups.<id>
+ *   - skills.items.<item> (solo para conceptos; las marcas como "React" no se traducen)
+ */
+
 export type Project = {
-  title: string;
-  description: string;
+  id: "fullstack" | "api" | "portfolio";
   tags: string[];
   repo?: string;
   demo?: string;
 };
 
 export type SkillGroup = {
-  title: string;
-  icon: "frontend" | "backend" | "database" | "tools";
+  id: "frontend" | "backend" | "database" | "tools";
   items: string[];
 };
 
-// TODO: reemplaza estos proyectos de ejemplo con los tuyos.
+// TODO: reemplazá estos proyectos de ejemplo con los tuyos (y sus textos en home.json).
 export const projects: Project[] = [
   {
-    title: "Proyecto Full Stack",
-    description:
-      "Aplicación web con autenticación, panel de administración y API REST. Describe aquí el problema que resuelve y el impacto.",
+    id: "fullstack",
     tags: ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
     repo: "https://github.com/Guille-LC",
   },
   {
-    title: "API REST",
-    description:
-      "Servicio backend con validación, tests y documentación OpenAPI. Menciona métricas concretas si las tienes.",
+    id: "api",
     tags: ["Node.js", "Express", "Docker"],
     repo: "https://github.com/Guille-LC",
   },
   {
-    title: "Este portafolio",
-    description:
-      "Sitio optimizado para SEO: metadata, Open Graph dinámico, sitemap, robots y datos estructurados JSON-LD.",
+    id: "portfolio",
     tags: ["Next.js", "Tailwind CSS", "SEO"],
     repo: "https://github.com/Guille-LC/Guillermo-Laviero-Correia-s-Portfolio",
   },
@@ -39,23 +39,19 @@ export const projects: Project[] = [
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Frontend",
-    icon: "frontend",
+    id: "frontend",
     items: ["TypeScript", "React", "Next.js", "Tailwind CSS", "HTML", "CSS"],
   },
   {
-    title: "Backend",
-    icon: "backend",
-    items: ["Node.js", "Express", "REST APIs", "Autenticación"],
+    id: "backend",
+    items: ["Node.js", "Express", "restApis", "auth"],
   },
   {
-    title: "Bases de datos",
-    icon: "database",
+    id: "database",
     items: ["PostgreSQL", "MongoDB", "Prisma"],
   },
   {
-    title: "Herramientas",
-    icon: "tools",
-    items: ["Git", "Docker", "Vercel", "SEO técnico"],
+    id: "tools",
+    items: ["Git", "Docker", "Vercel", "seo"],
   },
 ];

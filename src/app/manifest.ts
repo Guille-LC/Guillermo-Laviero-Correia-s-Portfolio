@@ -1,16 +1,22 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
+import { getTranslation } from "@/app/i18n";
+import { fallbackLng } from "@/app/i18n/settings";
+import { TranslationFilesType } from "@/app/i18n/types/translation.types";
 
-export default function manifest(): MetadataRoute.Manifest {
+// El manifest es uno solo: se arma con el idioma por defecto.
+export default async function manifest(): Promise<MetadataRoute.Manifest> {
+  const { t } = await getTranslation(fallbackLng, TranslationFilesType.seo);
+
   return {
-    name: `${siteConfig.name} | ${siteConfig.role}`,
+    name: t("title", { name: siteConfig.name }),
     short_name: siteConfig.shortName,
-    description: siteConfig.description,
-    start_url: "/",
+    description: t("description", { name: siteConfig.name }),
+    start_url: `/${fallbackLng}`,
     display: "standalone",
     background_color: "#fafafa",
     theme_color: "#fafafa",
-    lang: siteConfig.language,
-    icons: [{ src: "/favicon.ico", sizes: "any", type: "image/x-icon" }],
+    lang: fallbackLng,
+    icons: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml" }],
   };
 }

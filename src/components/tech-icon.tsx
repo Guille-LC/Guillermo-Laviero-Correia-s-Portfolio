@@ -18,8 +18,8 @@ const techIcons: Record<string, TechIconSource> = {
   CSS: { logo: "css-3" },
   "Node.js": { logo: "nodejs-icon" },
   Express: { lucide: Server },
-  "REST APIs": { lucide: Webhook },
-  Autenticación: { lucide: KeyRound },
+  restApis: { lucide: Webhook },
+  auth: { lucide: KeyRound },
   PostgreSQL: { logo: "postgresql" },
   MongoDB: { logo: "mongodb-icon" },
   Prisma: { logo: "prisma", invertOnDark: true },
@@ -27,7 +27,7 @@ const techIcons: Record<string, TechIconSource> = {
   Docker: { logo: "docker-icon" },
   Vercel: { logo: "vercel-icon", invertOnDark: true },
   SEO: { lucide: Search },
-  "SEO técnico": { lucide: Search },
+  seo: { lucide: Search },
 };
 
 /**
