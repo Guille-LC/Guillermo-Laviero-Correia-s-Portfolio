@@ -3,7 +3,7 @@
  * Los textos traducibles (rol, descripción, keywords) viven en src/app/i18n/locales/.
  */
 
-const rawUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const rawUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:5000";
 
 export const siteConfig = {
   name: "Guillermo Laviero Correia",

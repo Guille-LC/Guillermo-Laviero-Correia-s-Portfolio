@@ -45,7 +45,7 @@
     }
   },
   "skills": {
-    "title": "Habilidades",
+    "title": "Habilidades técnicas",
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend",
