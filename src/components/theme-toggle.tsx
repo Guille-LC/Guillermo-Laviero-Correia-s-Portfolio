@@ -1,0 +1,44 @@
+"use client";
+
+import { useLayoutEffect } from "react";
+import { Moon, Sun } from "lucide-react";
+import { applyStoredTheme, DEFAULT_THEME, THEME_STORAGE_KEY, type Theme } from "@/lib/theme";
+
+export function ThemeToggle() {
+  // En desarrollo, Strict Mode resetea los atributos de <html> al remontar; los reaplicamos.
+  // En producción no cambia nada (el script en línea ya los puso).
+  useLayoutEffect(() => {
+    applyStoredTheme();
+  }, []);
+
+  function toggle() {
+    const root = document.documentElement;
+    const current = (root.getAttribute("data-theme") as Theme | null) ?? DEFAULT_THEME;
+    const next: Theme = current === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    root.setAttribute("data-theme-chosen", "");
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch {
+      // Sin persistencia: el cambio vale solo para esta visita.
+    }
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={toggle}
+      aria-label="Cambiar entre tema claro y oscuro"
+      title="Cambiar tema"
+      className="relative inline-flex size-9 items-center justify-center rounded-full border border-border bg-surface text-foreground transition-colors hover:border-accent hover:text-accent"
+    >
+      {/* Anillo pulsante para invitar al click; se oculta cuando el usuario ya eligió tema */}
+      <span
+        aria-hidden="true"
+        className="theme-hint pointer-events-none absolute inset-0 rounded-full ring-2 ring-accent motion-safe:animate-ping"
+      />
+      <Moon className="size-4 dark:hidden" aria-hidden="true" />
+      <Sun className="hidden size-4 dark:block" aria-hidden="true" />
+    </button>
+  );
+}

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 760" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="glow1" cx="80%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="5%" cy="95%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="codeFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000"/>
+      <stop offset="22%" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="codeMask">
+      <rect x="1000" y="0" width="920" height="760" fill="url(#codeFade)"/>
+    </mask>
+  </defs>
+
+  <rect width="1920" height="760" fill="#0a0a0a"/>
+  <rect width="1920" height="760" fill="url(#grid)"/>
+  <rect width="1920" height="760" fill="url(#glow1)"/>
+  <rect width="1920" height="760" fill="url(#glow2)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" fill="#ffffff" fill-opacity="0.04">
+    <text x="40" y="300" font-size="280">&lt;/&gt;</text>
+    <text x="620" y="760" font-size="220">{ }</text>
+  </g>
+
+  <g mask="url(#codeMask)" opacity="0.55">
+    <rect x="1040" y="80" width="830" height="600" rx="16" fill="#141416" fill-opacity="0.7" stroke="#27272a"/>
+    <line x1="1040" y1="128" x2="1870" y2="128" stroke="#27272a"/>
+    <circle cx="1070" cy="104" r="7" fill="#f87171"/>
+    <circle cx="1094" cy="104" r="7" fill="#fbbf24"/>
+    <circle cx="1118" cy="104" r="7" fill="#34d399"/>
+    <text x="1146" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#71717a">portfolio.ts</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" fill="#e4e4e7" xml:space="preserve">
+      <g fill="#52525b" text-anchor="end">
+        <text x="1102" y="172">1</text>
+        <text x="1102" y="205">2</text>
+        <text x="1102" y="238">3</text>
+        <text x="1102" y="271">4</text>
+        <text x="1102" y="304">5</text>
+        <text x="1102" y="337">6</text>
+        <text x="1102" y="370">7</text>
+        <text x="1102" y="403">8</text>
+        <text x="1102" y="436">9</text>
+        <text x="1102" y="469">10</text>
+        <text x="1102" y="502">11</text>
+        <text x="1102" y="535">12</text>
+        <text x="1102" y="568">13</text>
+        <text x="1102" y="601">14</text>
+        <text x="1102" y="634">15</text>
+        <text x="1102" y="667">16</text>
+      </g>
+      <text x="1126" y="172"><tspan fill="#c084fc">import</tspan> { <tspan fill="#22d3ee">Developer</tspan> } <tspan fill="#c084fc">from</tspan> <tspan fill="#34d399">"@/types"</tspan>;</text>
+      <text x="1126" y="238"><tspan fill="#c084fc">const</tspan> dev: <tspan fill="#22d3ee">Developer</tspan> = {</text>
+      <text x="1126" y="271">  role: <tspan fill="#34d399">"Full Stack"</tspan>,</text>
+      <text x="1126" y="304">  stack: [<tspan fill="#34d399">"TypeScript"</tspan>, <tspan fill="#34d399">"Next.js"</tspan>],</text>
+      <text x="1126" y="337">  backend: [<tspan fill="#34d399">"Node.js"</tspan>, <tspan fill="#34d399">"PostgreSQL"</tspan>],</text>
+      <text x="1126" y="370">  seo: <tspan fill="#f472b6">true</tspan>,</text>
+      <text x="1126" y="403">};</text>
+      <text x="1126" y="469"><tspan fill="#71717a">// De la idea a producción</tspan></text>
+      <text x="1126" y="502"><tspan fill="#c084fc">export async function</tspan> <tspan fill="#fbbf24">ship</tspan>(idea: <tspan fill="#22d3ee">string</tspan>) {</text>
+      <text x="1126" y="535">  <tspan fill="#c084fc">const</tspan> api = <tspan fill="#c084fc">await</tspan> <tspan fill="#fbbf24">createApi</tspan>(idea);</text>
+      <text x="1126" y="568">  <tspan fill="#c084fc">const</tspan> ui = <tspan fill="#fbbf24">render</tspan>(&lt;<tspan fill="#22d3ee">App</tspan> api={api} /&gt;);</text>
+      <text x="1126" y="601">  <tspan fill="#c084fc">return</tspan> <tspan fill="#fbbf24">deploy</tspan>(ui);</text>
+      <text x="1126" y="634">}</text>
+      <rect x="1128" y="649" width="11" height="23" fill="#34d399"/>
+    </g>
+  </g>
+</svg>
